@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula OS | Command Interface</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- 🌌 Background -->
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+<div class="blob b3"></div>
+
+<div class="glass-container" id="main-ui">
+
+    <nav>
+        <div class="logo">NEBULA<span>⚡OS</span></div>
+        <div id="clock">--:--:--</div>
+    </nav>
+
+    <header class="hero">
+        <h1 id="greeting">Initializing Nebula...</h1>
+        <p id="wisdom">Connecting to cosmic intelligence...</p>
+    </header>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <small>🧠 System</small>
+            <h3 id="sys-status">...</h3>
+        </div>
+
+        <div class="stat-card">
+            <small>🔋 Power</small>
+            <h3 id="battery-status">--%</h3>
+        </div>
+
+        <div class="stat-card">
+            <small>🌗 Environment</small>
+            <h3 id="vibe-status">...</h3>
+        </div>
+
+    </div>
+
+    <footer class="glass-footer">
+        <input type="text" id="commandInput" placeholder="✦ Enter command into the void..." class="nebula-input">
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+:root {
+    --bg: #070b1a;
+    --glass: rgba(255, 255, 255, 0.06);
+    --border: rgba(255, 255, 255, 0.12);
+    --accent: #38bdf8;
+    --text: #f8fafc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #0b1026, #05060f);
+    color: var(--text);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 🌌 glowing blobs */
+.blob {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    filter: blur(90px);
+    z-index: -1;
+    animation: float 18s infinite ease-in-out;
+}
+
+.b1 { top: -10%; left: -10%; background: #0ea5e9; }
+.b2 { bottom: -10%; right: -10%; background: #6366f1; animation-delay: -5s; }
+.b3 { top: 40%; left: 40%; background: #d946ef; width: 280px; height: 280px; opacity: 0.5; }
+
+@keyframes float {
+    0% { transform: translate(0,0) scale(1); }
+    50% { transform: translate(80px,40px) scale(1.15); }
+    100% { transform: translate(0,0) scale(1); }
+}
+
+/* 🧊 glass UI */
+.glass-container {
+    width: 85%;
+    max-width: 1000px;
+    height: 80vh;
+    background: var(--glass);
+    backdrop-filter: blur(25px);
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+    transition: transform 0.1s ease-out;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 300;
+}
+
+.hero p {
+    opacity: 0.7;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border);
+    padding: 20px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.nebula-input {
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.nebula-input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 20px rgba(56,189,248,0.2);
+}
